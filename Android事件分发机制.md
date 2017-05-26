@@ -1,6 +1,6 @@
  个人感觉事件分发的最常用的是处理onTouch,onClick 事件。  onTouch 优先于 onClick.  
  onTouch 时间返回值，false 表示 继续分发下去。  true 表示事件已处理，不在往下分发。
- 点击任一组件，首先触发的是组件的dispatchTouchEvent 方法。  
+ 点击任一组件，首先触发的是组件 dispatchTouchEvent 方法。  然后 onInterceptTouchEvent 判断是否 向子view 分发事件。
 
  层级关系 MyRelativeLayout  --->  MyLinerLayout -----> MyButton
 05-26 16:52:57.099 9875-9875/com.wjf.mystudy E/MyRelativeLayout: MyRelativeLayout  dispatchTouchEvent0
@@ -27,4 +27,3 @@
 1. Android事件分发是先传递到ViewGroup，再由ViewGroup传递到View的。
 2. 在ViewGroup中可以通过onInterceptTouchEvent方法对事件传递进行拦截，onInterceptTouchEvent方法返回true代表不允许事件继续向子View传递，返回false代表不对事件进行拦截，默认返回false。
 3. 子View中如果将传递的事件消费掉，ViewGroup中将无法接收到任何事件。
-
