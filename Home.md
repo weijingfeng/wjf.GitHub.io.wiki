@@ -4,7 +4,7 @@
 网络请求  http  tcp/ip  https    
               volley   okhttp  retrofit    socket   推送机制
 
-view     自定义view   事件分发    
+view     自定义view   [事件分发](https://github.com/weijingfeng/wjf.GitHub.io/wiki/Android事件分发机制)    
 
 UI处理    rxjava    eventbus
  
