@@ -118,8 +118,12 @@ if(this.mResponse.isSuccess()) {
                 }
 
 
+volley.toolbox  为我们提供了很多工具。包括请求解析数据格式相关的 JsonRequest  StringRequest  ImageRequest JsonArrayRequest           JsonObjectRequest
+                                      网络图片自定义view        NetworkImageView 
+                                     HurlStack   封装的HttpURLConnection
+                                     缓存，请求头 等等       
+
 总结，我们队volley 的封装
    1 ： 缓存，线程池。   是要重写volley 类，重新定义RequestQueue 。
    2 ： 请求数据解析的封装， 主要是重写Request的parseNetworkResponse()方法
    3：  返回数据的的封装，主要是重写response 的回调result 和 error
-
